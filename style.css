@@ -341,3 +341,31 @@ footer {
     color: var(--champagne);
     border-top: 1px solid var(--antique-gold);
 }
+/* SHUBH VIVAH - WHITE BACKGROUND */
+.shubh-vivah {
+    background: #FFFDF8 !important;
+    color: #350B18 !important;
+}
+
+.shubh-vivah h1,
+.shubh-vivah h2,
+.shubh-vivah h3,
+.shubh-vivah p {
+    color: #350B18 !important;
+}
+
+/* LOCATION - DARK ROYAL BACKGROUND */
+.location-section {
+    background: #350B18 !important;
+    color: #F3DFC0 !important;
+}
+
+.location-section h1,
+.location-section h2,
+.location-section h3 {
+    color: #C49A53 !important;
+}
+
+.location-section p {
+    color: #F3DFC0 !important;
+}
