@@ -25,3 +25,36 @@ document.getElementById("langBtn").addEventListener("click", () => {
   });
   document.getElementById("langBtn").textContent = hindi ? "English" : "हिंदी";
 });
+const weddingMusic =
+  document.getElementById("weddingMusic");
+
+const musicToggle =
+  document.getElementById("musicToggle");
+
+if (weddingMusic && musicToggle) {
+
+  weddingMusic.volume = 0.45;
+
+  musicToggle.addEventListener("click", async () => {
+
+    if (weddingMusic.paused) {
+
+      try {
+        await weddingMusic.play();
+        musicToggle.textContent = "♫ Pause Music";
+      } catch (error) {
+        musicToggle.textContent = "♫ Try Again";
+        console.error("Music could not play:", error);
+      }
+
+    } else {
+
+      weddingMusic.pause();
+      musicToggle.textContent = "♫ Play Wedding Music";
+
+    }
+
+  });
+
+}
+
