@@ -1,1 +1,343 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7eee5;color:#563d32;font-family:'Cormorant Garamond',serif}.topbar{height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#f2e4d7;border-bottom:1px solid #dfc6ad}.top-note{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8d6a57}.lang-btn{border:1px solid #b78a69;background:transparent;color:#6d4937;padding:7px 14px;border-radius:20px;cursor:pointer;font-family:'Hind',sans-serif}.hero{min-height:90vh;position:relative;text-align:center;padding:55px 20px 42px;overflow:hidden;background:radial-gradient(ellipse at center,#fffaf4 0%,#f7eee5 62%,#eedbca 100%)}.mandala{position:absolute;top:20px;right:5%;font-size:130px;color:#d9b797;opacity:.22}.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a47759;margin:0 0 16px}.ganesh{font-family:'Hind',sans-serif;font-size:23px;color:#a66e3e;margin:22px 0 10px}.shlok{font-family:'Hind',serif;font-size:15px;line-height:2;color:#80604b}.envelope-wrap{margin:35px auto 22px;width:220px;height:140px;display:grid;place-items:center}.envelope{position:relative;width:200px;height:115px;background:#e6c8a9;border:1px solid #c79d78;box-shadow:0 12px 25px #8d624322;display:grid;place-items:center}.envelope:before,.envelope:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid}.envelope:before{left:0;border-width:0 100px 68px 0;border-color:transparent #d9b38f transparent transparent}.envelope:after{right:0;border-width:68px 100px 0 0;border-color:#eddbc7 transparent transparent transparent}.envelope-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:100px solid transparent;border-right:100px solid transparent;border-top:62px solid #f0dcc5;z-index:1}.seal{position:absolute;z-index:2;top:42px;width:46px;height:46px;border-radius:50%;background:#9e5945;color:#fff0df;display:grid;place-items:center;font-size:17px;border:3px double #d9ad83;box-shadow:0 3px 8px #6c382b55}.seal span{font-size:10px}.envelope-label{position:absolute;z-index:2;bottom:9px;font:8px Arial,sans-serif;letter-spacing:2px;color:#805d48}.tap-hint{font:italic 16px 'Cormorant Garamond',serif;color:#9b755d}h1{font-size:clamp(48px,9vw,88px);font-weight:500;margin:15px 0 4px;color:#704735;line-height:1}h1 span{display:inline-block}h1 i{font-family:'Great Vibes',cursive;font-size:.7em;color:#b17d59;padding:0 12px}.hero-date{letter-spacing:5px;font:12px Arial,sans-serif;color:#9d755b;margin:20px}.scroll-link{display:inline-block;margin-top:28px;text-decoration:none;color:#9c7357;font:10px Arial,sans-serif;letter-spacing:2px}.section{text-align:center;padding:90px 7%;max-width:1100px;margin:auto}.intro{border-top:1px solid #e1cbb6}.section h2{font-size:clamp(34px,5vw,52px);font-weight:500;margin:0 0 25px;color:#714c3a}.intro-copy{font-size:20px;line-height:1.5;color:#866752}.name-script,.closing-names{font-family:'Great Vibes',cursive;font-size:clamp(42px,7vw,64px);font-weight:400;color:#a56c4c;margin:10px 0}.family-line{font:14px 'Hind',sans-serif;color:#876b59}.with{margin:24px;color:#b58b67}.ornament{font-size:30px;color:#c39b78;margin:32px}.countdown-section{background:#efe0d1;max-width:none}.countdown{display:flex;justify-content:center;gap:clamp(12px,4vw,42px);margin:35px auto}.countdown div{min-width:75px;padding:15px 12px;border:1px solid #d0ad8d;background:#f8efe6}.countdown strong{display:block;font-size:42px;font-weight:500;color:#87583f}.countdown span{font:10px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#98765e}.date-note{font:12px Arial,sans-serif;letter-spacing:2px;color:#94735c}.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}.event-card{position:relative;text-align:left;padding:28px;background:#fff9f2;border:1px solid #e3cdb8;min-height:185px;box-shadow:0 8px 22px #8c60400b}.event-card.featured{background:#ead5c1}.event-number{position:absolute;right:20px;top:12px;font-size:38px;color:#d7b89a;opacity:.7}.event-date{font:10px Arial,sans-serif;letter-spacing:2px;color:#a47759}.event-card h3{font-size:28px;font-weight:500;margin:10px 0}.event-card p:last-child{font:13px 'Hind',sans-serif;color:#896e5c}.venue{background:#f2e5d9;max-width:none}.venue-card{max-width:580px;margin:15px auto;display:flex;align-items:center;gap:22px;text-align:left;background:#fff9f2;padding:20px 25px;border:1px solid #e2cbb5}.venue-icon{font-size:35px;color:#a97855}.venue-card h3{font-size:25px;margin:0 0 4px;font-weight:500}.venue-card p{margin:0;font:14px 'Hind',sans-serif}.venue-card small{display:block;margin-top:6px;color:#a17b61;font:11px Arial,sans-serif}.map-note{font:12px 'Hind',sans-serif;color:#987862;margin-top:24px}.blessings{padding-bottom:100px}.lotus{font-size:50px;color:#b88662;margin-bottom:20px}.closing-names{font-size:58px}.closing-names span{font-family:'Cormorant Garamond',serif;font-size:30px;color:#b78c6b}.shubh{font-family:'Hind',sans-serif;color:#a36f4d;font-size:20px;margin-top:25px}footer{text-align:center;padding:20px;background:#e8d6c5;color:#98745d;font:10px Arial,sans-serif;letter-spacing:1px}@media(max-width:650px){.hero{min-height:760px;padding-top:45px}.event-grid{grid-template-columns:1fr}.section{padding:65px 6%}.countdown{gap:7px}.countdown div{min-width:62px;padding:12px 5px}.countdown strong{font-size:32px}.countdown span{font-size:8px}.top-note{letter-spacing:1px;font-size:9px}.shlok{font-size:13px}}
+:root {
+  --royal-maroon: #35101D;
+  --wine: #70263D;
+  --antique-gold: #C49A53;
+  --warm-ivory: #F0DFC1;
+  --dark-brown: #29151A;
+}
+
+/* Main website */
+
+body {
+  background-color: var(--warm-ivory);
+  color: var(--dark-brown);
+}
+
+/* Headings */
+
+h1, h2, h3 {
+  color: var(--royal-maroon);
+}
+
+/* Buttons */
+
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Family wishes */
+
+.family-wishes {
+  background: var(--royal-maroon);
+  color: var(--warm-ivory);
+}
+
+.family-wishes h2 {
+  color: var(--antique-gold);
+}
+
+.wishes-card {
+  background: var(--wine);
+  border: 1px solid var(--antique-gold);
+  border-radius: 8px;
+  box-shadow: 0 8px 25px #1c081044;
+}
+
+.wishes-card h3 {
+  color: var(--antique-gold);
+}
+
+.family-names,
+.family-footer {
+  color: var(--warm-ivory);
+}
+
+.wishes-divider,
+.wishes-ending {
+  color: var(--antique-gold);
+}
+
+/* Music player */
+
+.music-control {
+  position: fixed;
+  bottom: 24px;
+  right: 22px;
+  z-index: 9999;
+}
+
+#musicToggle {
+  background: var(--antique-gold);
+  color: var(--royal-maroon);
+  border: 1px solid var(--warm-ivory);
+  border-radius: 35px;
+  padding: 14px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 20px #0005;
+}
+
+#musicToggle:hover {
+  background: var(--warm-ivory);
+}
+
+/* Mobile design */
+
+@media (max-width: 600px) {
+  .music-control {
+    bottom: 16px;
+    right: 12px;
+  }
+
+  #musicToggle {
+    padding: 12px 17px;
+    font-size: 12px;
+  }
+}
+
+/* FAMILY WISHES SECTION */
+
+.family-wishes {
+  padding: 90px 20px;
+  text-align: center;
+  background: #f4e6d9;
+  color: #704a38;
+}
+
+.wishes-subtitle {
+  color: #b27d58;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.family-wishes h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.wishes-divider {
+  color: #bd8a61;
+  font-size: 28px;
+  margin: 25px 0;
+}
+
+.wishes-card {
+  max-width: 680px;
+  margin: 25px auto;
+  padding: 35px 25px;
+  background: #fffaf5;
+  border: 1px solid #dfc3a8;
+  box-shadow: 0 5px 20px #704a3810;
+}
+
+.wishes-card h3 {
+  font-family: serif;
+  font-size: 25px;
+  color: #a16d4e;
+  margin-bottom: 22px;
+}
+
+.family-names {
+  font-family: serif;
+  font-size: 19px;
+  line-height: 2;
+}
+
+.family-footer {
+  font-size: 17px;
+  margin-top: 15px;
+}
+
+.wishes-ending {
+  font-family: serif;
+  font-size: 27px;
+  color: #a16d4e;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+  .family-wishes h2 {
+    font-size: 32px;
+  }
+
+  .family-names {
+    font-size: 17px;
+  }
+
+  .wishes-card {
+    padding: 25px 15px;
+  }
+}
+
+/* =====================================
+   SONALI & SUMIT - ROYAL WEDDING THEME
+   COLOR OVERRIDE ONLY
+===================================== */
+
+:root {
+    --royal-maroon: #350B18;
+    --burgundy: #651B32;
+    --wine: #48101F;
+    --antique-gold: #B98A45;
+    --champagne: #F3DFC0;
+    --warm-ivory: #F6E8D4;
+    --dark-wine: #260914;
+}
+
+/* Main background */
+body {
+    background-color: var(--royal-maroon);
+    color: var(--champagne);
+}
+
+/* Navigation */
+.topbar {
+    background: var(--dark-wine);
+    color: var(--champagne);
+    border-color: var(--antique-gold);
+}
+
+.topbar a,
+.topbar button,
+.top-note {
+    color: var(--champagne);
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #350B18,
+        #651B32,
+        #48101F
+    );
+    color: var(--champagne);
+}
+
+.hero h1,
+.hero h2,
+.hero p,
+.hero .eyebrow,
+.hero .ganesh,
+.hero .shlok {
+    color: var(--champagne);
+}
+
+/* Envelope */
+.envelope {
+    background-color: #D8B98D;
+}
+
+.envelope-label {
+    color: var(--royal-maroon);
+}
+
+.seal {
+    background: var(--antique-gold);
+    color: var(--dark-wine);
+}
+
+/* Family section */
+.family-wishes {
+    background: linear-gradient(
+        135deg,
+        #F6E8D4,
+        #EBD3AE
+    );
+    color: var(--royal-maroon);
+}
+
+.family-wishes h2,
+.family-wishes h3,
+.family-wishes p {
+    color: var(--royal-maroon);
+}
+
+.wishes-card {
+    background: #FFF4E4;
+    border-color: var(--antique-gold);
+}
+
+/* Other sections: alternating royal colours */
+main > section:nth-of-type(3) {
+    background: var(--wine);
+    color: var(--champagne);
+}
+
+main > section:nth-of-type(4) {
+    background: var(--champagne);
+    color: var(--royal-maroon);
+}
+
+main > section:nth-of-type(5) {
+    background: var(--burgundy);
+    color: var(--champagne);
+}
+
+main > section:nth-of-type(6) {
+    background: var(--warm-ivory);
+    color: var(--royal-maroon);
+}
+
+main > section:nth-of-type(7) {
+    background: var(--dark-wine);
+    color: var(--champagne);
+}
+
+/* Headings and text in dark sections */
+main > section:nth-of-type(3) h1,
+main > section:nth-of-type(3) h2,
+main > section:nth-of-type(3) h3,
+main > section:nth-of-type(5) h1,
+main > section:nth-of-type(5) h2,
+main > section:nth-of-type(5) h3,
+main > section:nth-of-type(7) h1,
+main > section:nth-of-type(7) h2,
+main > section:nth-of-type(7) h3 {
+    color: var(--antique-gold);
+}
+
+/* Headings in light sections */
+main > section:nth-of-type(4) h1,
+main > section:nth-of-type(4) h2,
+main > section:nth-of-type(4) h3,
+main > section:nth-of-type(6) h1,
+main > section:nth-of-type(6) h2,
+main > section:nth-of-type(6) h3 {
+    color: var(--royal-maroon);
+}
+
+/* Cards */
+.card,
+.event-card,
+.countdown-card,
+.wishes-card {
+    border-color: var(--antique-gold);
+}
+
+/* Gold buttons */
+button,
+.music-control {
+    border-color: var(--antique-gold);
+}
+
+/* Links */
+a {
+    color: var(--antique-gold);
+}
+
+/* Footer */
+footer {
+    background: var(--dark-wine);
+    color: var(--champagne);
+    border-top: 1px solid var(--antique-gold);
+}
